@@ -1,0 +1,18 @@
+repos:
+  - repo: https://github.com/charliermarsh/ruff-pre-commit
+    rev: main
+    hooks:
+      - id: ruff
+        args: [--fix]
+
+  - repo: https://github.com/psf/black
+    rev: main
+    hooks:
+      - id: black
+        language_version: python3.12
+
+  - repo: https://github.com/pre-commit/mirrors-isort
+    rev: main
+    hooks:
+      - id: isort
+        args: ["--profile", "black"]
