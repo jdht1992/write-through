@@ -1,18 +1,24 @@
 repos:
   - repo: https://github.com/charliermarsh/ruff-pre-commit
-    rev: main
+    rev: v0.15.0
     hooks:
       - id: ruff
         args: [--fix]
 
   - repo: https://github.com/psf/black
-    rev: main
+    rev: 26.1.0
     hooks:
       - id: black
         language_version: python3.12
 
   - repo: https://github.com/pre-commit/mirrors-isort
-    rev: main
+    rev: v5.10.1
     hooks:
       - id: isort
         args: ["--profile", "black"]
+
+  - repo: https://github.com/pre-commit/mirrors-mypy
+    rev: v1.19.1
+    hooks:
+      - id: mypy
+        additional_dependencies: []
